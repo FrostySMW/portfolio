@@ -1,131 +1,66 @@
-# Frost — Portfolio
+<div align="center">
 
-Personal portfolio site for **Frost (FrostySMW)** — Roblox scripter and game owner. Sleek dark mode with a white + pink color story, built as a static site so it deploys to GitHub Pages with zero build step.
+<img src="assets/images/profile-banner-background-1.png" alt="" width="100%" />
 
-> Live: `https://<your-username>.github.io/<repo>/` once deployed (see below).
+<br />
 
-## Features
+<img src="assets/images/profilepicture-default.png" alt="Frost" width="120" height="120" style="border-radius: 50%;" />
 
-- Compact "all-in-one" hero: profile picture, banner, bio, and contact links combined
-- Studios & affiliations grid (Nocturnal Studios, Realm Reborn, Solaria, etc.)
-- DOs &amp; DON'Ts approach card — clear about what I take on
-- Past &amp; current games with status pills (Live / In Development / Beta)
-- Showcase grid with embedded MP4 videos for proof-of-work
-- Custom 404 page on-brand
-- Sticky glass-morphism nav with mobile menu
-- Scroll-reveal animations powered by `IntersectionObserver`
-- Cursor-tracking glow on studio cards
-- Auto-pauses other showcase videos when you start a new one
-- Fully responsive, respects `prefers-reduced-motion`
-- No build step, no dependencies
+# Hey, I'm Frost.
 
-## Project structure
+**Roblox scripter & game owner — 6+ years building experiences across the platform.**
 
-```
-portfolio/
-├── index.html              # Main page (hero, studios, approach, works, showcases)
-├── 404.html                # Custom 404
-├── README.md
-├── .nojekyll               # Tells GitHub Pages to skip Jekyll processing
-├── .gitignore
-└── assets/
-    ├── css/styles.css      # All styles + design tokens
-    ├── js/main.js          # Nav, mobile menu, scroll reveals, video pause logic
-    ├── images/             # Profile pic, banner, studio logos, game logos
-    └── videos/             # Showcase MP4s (NPC system, dragon flight, etc.)
-```
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-frostysmw.github.io%2Fportfolio-ff2d7a?style=for-the-badge&labelColor=07070b)](https://frostysmw.github.io/portfolio/)
+[![Roblox](https://img.shields.io/badge/Roblox-@FrostySMW-ffffff?style=for-the-badge&logo=roblox&logoColor=ff2d7a&labelColor=07070b)](https://www.roblox.com/users/142828340/profile)
+[![Discord](https://img.shields.io/badge/Discord-@FrostySMW-5865F2?style=for-the-badge&logo=discord&logoColor=ffffff&labelColor=07070b)](https://discord.com/users/173119771099922433)
 
-## Local preview
+</div>
 
-Just open `index.html` in your browser. For best results — and so the local MP4 videos load reliably — serve it with any tiny HTTP server:
+---
 
-```bash
-# Python
-python -m http.server 8000
+## About
 
-# Node
-npx serve .
-```
+Owner of [Nocturnal Studios](https://www.roblox.com/communities/7421064/Nocturnal-Studios), co-owner of [The Realm Reborn](https://www.roblox.com/communities/35287587/The-Realm-Reborns), and partner & developer at [Solaria Interactive](https://solariainteractive.com/). I focus on **Luau scripting, game systems, and UI** — from NPC AI and quest pipelines to full hacking simulators.
 
-Then visit `http://localhost:8000`.
+If you want the full experience (with live game stats, video showcases, and the dark/pink design), head to the **[live portfolio →](https://frostysmw.github.io/portfolio/)**
 
-## Customizing
+## Currently shipping
 
-All content lives in `index.html`. Common things you'll want to tweak:
+| Game | Studio | Status |
+| --- | --- | --- |
+| **[CyberNet](https://www.roblox.com/games/94098365156148/CyberNet-BETA)** — UI-based hacking simulator | Nocturnal Studios | Live · Beta |
+| **[The Core](https://www.roblox.com/games/18940328291/The-Core-Tower-Defense)** — UI tower defense | Nocturnal Studios | Live |
+| **[Swarm Simulator 2](https://www.roblox.com/games/74996988722629/Swarm-Simulator-2)** — Idle / incremental | Nocturnal Studios | Live |
+| **[The Capital of the Realm](https://www.roblox.com/games/82465164655976/The-Capital-of-the-Realm)** — Serve. Rule. Fight. | The Realm Reborn | Live |
+| **Nova RTS** — Hex-tile RTS | Tiny Tactics | In Development |
+| **Space Wars** — Open-space combat & resource sim | Nocturnal Studios | In Development |
 
-| What                               | Where                                                        |
-| ---------------------------------- | ------------------------------------------------------------ |
-| Bio / years / intro paragraph      | `<header class="hero">` → `.profile__bio`                    |
-| Profile pic                        | `assets/images/profilepicture-default.png`                   |
-| Banner background                  | `assets/images/profile-banner-background-1.png`              |
-| Discord / Roblox links             | Search for `discord.com/users` and `roblox.com/users`        |
-| Studios you're part of             | `<section id="studios">` cards                               |
-| What you do / don't do             | `<section id="approach">` lists                              |
-| Games (status, description, links) | `<section id="works">` `<article class="work">`              |
-| Showcase videos                    | `<section id="showcases">` — each `<article class="showcase">` |
-| Year in footer                     | Auto-set by `main.js`                                        |
+## What I work on
 
-### Adding a new game card
+**Yes** — Luau scripting · NPC systems (AI, combat, formations) · Quest & dialogue systems · UI / UX · Tower Defense / RTS / Simulator mechanics · DataStores & economy · Anti-exploit & secure remotes · Game architecture
 
-Copy any `<article class="work">` block in `<section id="works">`, swap the image, title, status pill (`status-pill--live` vs `status-pill--dev`), description, and roles.
+**No** — Weapon systems · Vehicle systems · 3D modeling · Animations · VFX · Music · Marketing · Rev-share gigs
 
-### Adding a new showcase
+## Studios & affiliations
 
-Copy any `<article class="showcase">` block. The `.showcase__videos` container can hold one, two, or three videos — add the matching modifier:
+[![Nocturnal Studios](https://img.shields.io/badge/Owner-Nocturnal_Studios-ff2d7a?style=flat-square&labelColor=07070b)](https://www.roblox.com/communities/7421064/Nocturnal-Studios)
+[![The Realm Reborn](https://img.shields.io/badge/Co--Owner-The_Realm_Reborn-ff2d7a?style=flat-square&labelColor=07070b)](https://www.roblox.com/communities/35287587/The-Realm-Reborns)
+[![Solaria Interactive](https://img.shields.io/badge/Partner-Solaria_Interactive-ff5d96?style=flat-square&labelColor=07070b)](https://solariainteractive.com/)
+[![The Last Dance](https://img.shields.io/badge/Developer-The_Last_Dance-a8a8b3?style=flat-square&labelColor=07070b)](https://www.roblox.com/communities/15749575/The-Last-Dance-Flames-of-Fate)
+[![Akaan Studios](https://img.shields.io/badge/Developer-Akaan_Studios-a8a8b3?style=flat-square&labelColor=07070b)](https://www.roblox.com/communities/7927929/Akaan-Studios)
+[![Crescent Realms](https://img.shields.io/badge/Developer-Crescent_Realms-a8a8b3?style=flat-square&labelColor=07070b)](https://www.roblox.com/communities/33119991/Crescent-Realms)
+[![The Regency](https://img.shields.io/badge/Developer-The_Regency-a8a8b3?style=flat-square&labelColor=07070b)](https://www.roblox.com/communities/33449136/The-Regency)
 
-```html
-<div class="showcase__videos">              <!-- 1 video, full width -->
-<div class="showcase__videos showcase__videos--2">  <!-- 2 side-by-side -->
-<div class="showcase__videos showcase__videos--3">  <!-- 3 in a row -->
-```
+## Work with me
 
-Drop your MP4 into `assets/videos/` and reference it.
+Available for **commissions** and the occasional long-term collab. Best way to reach me is **[Discord](https://discord.com/users/173119771099922433)**.
 
-### Re-theming
+For systems demos and proof-of-work videos (NPC AI, dragon flight, quest systems, etc.), check the **[Showcases section](https://frostysmw.github.io/portfolio/#showcases)** of the portfolio.
 
-All design tokens (colors, radii, shadows, gradients) live at the top of `assets/css/styles.css` under `:root`. Want a different accent? Change `--pink-500` and `--accent-grad` and the whole site re-themes itself.
+---
 
-```css
-:root {
-  --pink-500: #ff2d7a;
-  --accent-grad: linear-gradient(135deg, #ffffff, #ffd1e0, #ff5d96, #ff2d7a);
-}
-```
-
-## Deploying to GitHub Pages
-
-1. Create a new GitHub repository (any name, e.g. `portfolio`).
-2. Push this folder to it:
-
-```bash
-git init
-git add .
-git commit -m "Initial portfolio"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<repo>.git
-git push -u origin main
-```
-
-3. On GitHub: **Settings → Pages**.
-4. Under **Source**, choose **Deploy from a branch**.
-5. Select the `main` branch and the `/ (root)` folder. Save.
-6. Wait ~30 seconds. Your site is live at `https://<your-username>.github.io/<repo>/`.
-
-### Want it at the root domain (`<your-username>.github.io`)?
-
-Name the repository **exactly** `<your-username>.github.io`. GitHub Pages then serves it at the apex.
-
-### Custom domain
-
-Add a `CNAME` file in the project root containing your domain (e.g. `frost.dev`), then point your DNS records at GitHub's IPs ([docs](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)).
-
-## A note on video file size
-
-GitHub Pages has a soft 1 GB repo limit and recommends individual files stay under 100 MB. If your `assets/videos/` folder gets heavy, consider:
-
-- Compressing MP4s with `ffmpeg -i in.mp4 -c:v libx264 -crf 28 -preset slower -an out.mp4`
-- Hosting the originals on YouTube / Streamable and embedding via `<iframe>` instead
-
-## License
-
-MIT — do whatever you want with it.
+<div align="center">
+  <sub>This repo hosts the source for my portfolio site. Built with plain HTML, CSS, and vanilla JS — deployed via GitHub Pages.</sub>
+  <br />
+  <sub>For local development & customization notes, see <a href="DEVELOPMENT.md">DEVELOPMENT.md</a>.</sub>
+</div>
